@@ -1,4 +1,4 @@
-# Executive Brief: Reduce I/O Cost & Latency in High‑Churn Counters with VSA
+
 *Date:* October 26, 2025  
 *Audience:* Non‑technical stakeholders
 
